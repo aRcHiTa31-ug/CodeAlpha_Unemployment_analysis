@@ -1,0 +1,73 @@
+# Unemployment in India — Analysis
+
+Python analysis of unemployment trends in India using two public datasets,
+with a focus on the impact of Covid-19 and seasonal patterns.
+
+## Project Structure
+
+```
+.
+├── main.py
+├── requirements.txt
+├── .gitignore
+├── README.md
+├── data/
+│   ├── Unemployment_in_India.csv
+│   └── Unemployment_Rate_upto_11_2020.csv
+└── output/                      <- created automatically when you run main.py
+    ├── cleaned_unemployment_in_india.csv
+    ├── cleaned_unemployment_upto_2020.csv
+    ├── combined_cleaned.csv
+    ├── insights.txt
+    └── plots/
+        ├── 01_national_trend.png
+        ├── 02_covid_impact_boxplot.png
+        ├── 03_top_states.png
+        ├── 04_seasonal_trend.png
+        ├── 05_rural_vs_urban.png
+        └── 06_correlation_heatmap.png
+```
+
+## Setup (PyCharm)
+
+1. Open this folder as a PyCharm project.
+2. Create/select a virtual environment: **File → Settings → Project → Python
+   Interpreter → Add Interpreter → Virtualenv**.
+3. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. Make sure the two CSV files sit inside a `data/` folder next to `main.py`
+   (see structure above). Download them from the link in the task if you
+   don't already have them.
+5. Run `main.py` (right-click → Run, or `python main.py` in the terminal).
+
+## What the script does
+
+1. **Load** — reads both raw CSVs.
+2. **Clean** — strips whitespace from column names/values, parses dates,
+   coerces numeric columns, drops empty/duplicate rows and rows missing
+   core fields.
+3. **Explore** — prints shape, date range, missing-value counts, and summary
+   statistics for each dataset.
+4. **Combine** — merges the shared columns from both files into one time
+   series for a fuller pre/post-Covid comparison.
+5. **Visualize** (saved to `output/plots/`):
+   - National unemployment trend over time, with the Covid-19 lockdown
+     marked.
+   - Pre-Covid vs post-Covid boxplot.
+   - Top 10 states by average unemployment rate.
+   - Monthly seasonality line chart.
+   - Rural vs urban comparison.
+   - Correlation heatmap between unemployment rate, employed count, and
+     labour participation rate.
+6. **Insights** — prints and saves (`output/insights.txt`) a short summary:
+   pre/post-Covid averages and the size of the jump, the peak rate and
+   where/when it happened, the highest- and lowest-unemployment states,
+   the seasonal peak month, and a rural-vs-urban comparison, followed by
+   a few policy-relevant takeaways.
+
+## Data Source
+
+Unemployment Rate dataset, India (Kaggle) — linked in the task instructions.
+

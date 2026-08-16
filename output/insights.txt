@@ -1,0 +1,28 @@
+UNEMPLOYMENT IN INDIA - KEY INSIGHTS
+=============================================
+1. Pre-Covid average unemployment rate:  9.48%
+2. Post-Covid average unemployment rate: 15.31%
+   -> Change: +5.82 percentage points (increase)
+3. Peak unemployment rate: 76.74% in Puducherry on 2020-04-30
+4. Highest average unemployment (top 5 states):
+     - Tripura: 27.48%
+     - Haryana: 26.60%
+     - Jharkhand: 20.31%
+     - Bihar: 19.06%
+     - Himachal Pradesh: 17.89%
+5. Lowest average unemployment (top 5 states):
+     - Meghalaya: 4.55%
+     - Odisha: 5.87%
+     - Assam: 5.99%
+     - Gujarat: 6.59%
+     - Karnataka: 6.94%
+6. Month with the highest average unemployment (seasonality): Apr
+7. Rural vs Urban average unemployment rate:
+     - Rural: 10.32%
+     - Urban: 13.17%
+
+POLICY-RELEVANT TAKEAWAYS
+---------------------------------------------
+- The sharp jump around March-April 2020 lines up with the Covid-19 lockdown, confirming the pandemic caused a severe, short-term shock to employment rather than a gradual trend.
+- Unemployment is unevenly distributed across states, so relief and job-creation programs targeted at the highest-affected states would likely be more effective than a uniform national approach.
+- Recurring monthly peaks suggest seasonal/agricultural employment cycles exist independent of Covid-19, useful for timing skill-development or public-works programs.
